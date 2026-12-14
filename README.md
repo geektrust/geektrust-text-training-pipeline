@@ -24,7 +24,6 @@ Your refactored pipeline must process the raw dataset accurately while bringing 
 | Output line | Original |
 |---|---|
 | `Total Time Taken` | about 3.8 seconds |
-| `Final records in dataset memory loop` | 150 |
 | `Tokenizer calls` | 750 |
 
 ### Expected output after your fix
@@ -32,7 +31,6 @@ Your refactored pipeline must process the raw dataset accurately while bringing 
 | Output line | Expected |
 |---|---|
 | `Total Time Taken` | well under 0.1 seconds |
-| `Final records in dataset memory loop` | 150 (unchanged: every row is still processed) |
 | `Tokenizer calls` | 1 |
 
 ---

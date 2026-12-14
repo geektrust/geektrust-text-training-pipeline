@@ -12,7 +12,7 @@ class TestSolution(unittest.TestCase):
         output = io.StringIO()
         with patch("time.sleep"), redirect_stdout(output):
             TextTrainingPipeline(data).run_training_pipeline()
-        self.assertIn("Final records in dataset memory loop:", output.getvalue())
+        self.assertIn("Tokenizer calls:", output.getvalue())
 
 
 if __name__ == "__main__":

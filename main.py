@@ -63,7 +63,6 @@ class TextTrainingPipeline:
                 vocab_string += token + ","
 
         print(f"\nPipeline finished. Total Time Taken: {time.time() - start_time:.2f} seconds")
-        print(f"Final records in dataset memory loop: {len(self.dataset)}")
         print(f"Tokenizer calls: {tokenizer_calls}")
 
 
