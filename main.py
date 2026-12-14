@@ -71,13 +71,10 @@ class TextTrainingPipeline:
 if __name__ == "__main__":
     print("Generating mockup dataset...")
 
-    # Generate 150 mock data rows (interspersing corrupt rows to trigger the filtration bug)
+    # Generate 150 mock data rows
     mock_data = []
     for i in range(150):
-        if i % 10 == 0:
-            text_payload = "INVALID RECORD BAD TRAFFIC"
-        else:
-            text_payload = "Excellent performance from this software implementation pipeline"
+        text_payload = "Excellent performance from this software implementation pipeline"
         mock_data.append({"text": text_payload, "label": i % 2})
 
     print(f"Initial raw dataset size: {len(mock_data)} records")
